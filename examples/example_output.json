@@ -1,0 +1,395 @@
+{
+  "tadasana": {
+    "joint_angles": {
+      "right_elbow": 174.97,
+      "left_elbow": 175.05,
+      "right_knee": 179.99,
+      "left_knee": 179.98,
+      "spine_bend": 0.1,
+      "torso_rotation": 0.01,
+      "right_shoulder_flexion": 175.0,
+      "left_shoulder_flexion": 175.04,
+      "right_hip_flexion": 179.88,
+      "left_hip_flexion": 179.9
+    },
+    "pose_parameters": {
+      "arm_symmetry": 99.96,
+      "knee_symmetry": 100.0,
+      "spine_straightness": 99.79,
+      "torso_tilt": -0.07,
+      "torso_rotation": 0.01,
+      "shoulder_alignment": 99.96,
+      "posture_stability": 99.82,
+      "right_arm_elevation": 5.0,
+      "left_arm_elevation": 4.96,
+      "weight_distribution": 50.0
+    },
+    "pose_score": 94.8,
+    "feedback": [
+      "Good form. Make minor adjustments for perfection."
+    ],
+    "comparison": {
+      "pose_name": "tadasana",
+      "pose_score": 94.8,
+      "overall_accuracy": 95.2,
+      "parameter_errors": {
+        "right_elbow": 0.0,
+        "left_elbow": 0.0,
+        "right_knee": 0.0,
+        "left_knee": 0.0,
+        "spine_bend": 0.0,
+        "torso_rotation": 0.0,
+        "torso_tilt": 0.0,
+        "right_arm_elevation": 0.0,
+        "left_arm_elevation": 0.0,
+        "arm_symmetry": 0.0,
+        "knee_symmetry": 0.0,
+        "spine_straightness": 0.0,
+        "shoulder_alignment": 0.0,
+        "weight_distribution": 0.0
+      },
+      "parameter_accuracies": {
+        "right_elbow": 99.9,
+        "left_elbow": 99.9,
+        "right_knee": 90.0,
+        "left_knee": 90.1,
+        "spine_bend": 99.8,
+        "torso_rotation": 100.0,
+        "torso_tilt": 99.8,
+        "right_arm_elevation": 96.7,
+        "left_arm_elevation": 96.6,
+        "arm_symmetry": 90.1,
+        "knee_symmetry": 90.0,
+        "spine_straightness": 90.4,
+        "shoulder_alignment": 90.1,
+        "weight_distribution": 100.0
+      },
+      "mismatches": [
+        {
+          "parameter": "right_elbow",
+          "label": "Right elbow",
+          "current_value": 174.97,
+          "target_min": 170,
+          "target_max": 180,
+          "deviation": 0.0,
+          "in_range": true
+        },
+        {
+          "parameter": "left_elbow",
+          "label": "Left elbow",
+          "current_value": 175.05,
+          "target_min": 170,
+          "target_max": 180,
+          "deviation": 0.0,
+          "in_range": true
+        },
+        {
+          "parameter": "right_knee",
+          "label": "Right knee",
+          "current_value": 179.99,
+          "target_min": 175,
+          "target_max": 180,
+          "deviation": 0.0,
+          "in_range": true
+        },
+        {
+          "parameter": "left_knee",
+          "label": "Left knee",
+          "current_value": 179.98,
+          "target_min": 175,
+          "target_max": 180,
+          "deviation": 0.0,
+          "in_range": true
+        },
+        {
+          "parameter": "spine_bend",
+          "label": "Spine bend",
+          "current_value": 0.1,
+          "target_min": -5,
+          "target_max": 5,
+          "deviation": 0.0,
+          "in_range": true
+        },
+        {
+          "parameter": "torso_rotation",
+          "label": "Torso rotation",
+          "current_value": 0.01,
+          "target_min": -5,
+          "target_max": 5,
+          "deviation": 0.0,
+          "in_range": true
+        },
+        {
+          "parameter": "torso_tilt",
+          "label": "Torso tilt",
+          "current_value": -0.07,
+          "target_min": -3,
+          "target_max": 3,
+          "deviation": 0.0,
+          "in_range": true
+        },
+        {
+          "parameter": "right_arm_elevation",
+          "label": "Right arm elevation",
+          "current_value": 5.0,
+          "target_min": 0,
+          "target_max": 15,
+          "deviation": 0.0,
+          "in_range": true
+        },
+        {
+          "parameter": "left_arm_elevation",
+          "label": "Left arm elevation",
+          "current_value": 4.96,
+          "target_min": 0,
+          "target_max": 15,
+          "deviation": 0.0,
+          "in_range": true
+        },
+        {
+          "parameter": "arm_symmetry",
+          "label": "Arm symmetry",
+          "current_value": 99.96,
+          "target_min": 90,
+          "target_max": 100,
+          "deviation": 0.0,
+          "in_range": true
+        },
+        {
+          "parameter": "knee_symmetry",
+          "label": "Knee symmetry",
+          "current_value": 100.0,
+          "target_min": 90,
+          "target_max": 100,
+          "deviation": 0.0,
+          "in_range": true
+        },
+        {
+          "parameter": "spine_straightness",
+          "label": "Spine straightness",
+          "current_value": 99.79,
+          "target_min": 90,
+          "target_max": 100,
+          "deviation": 0.0,
+          "in_range": true
+        },
+        {
+          "parameter": "shoulder_alignment",
+          "label": "Shoulder alignment",
+          "current_value": 99.96,
+          "target_min": 85,
+          "target_max": 100,
+          "deviation": 0.0,
+          "in_range": true
+        },
+        {
+          "parameter": "weight_distribution",
+          "label": "Weight distribution",
+          "current_value": 50.0,
+          "target_min": 45,
+          "target_max": 55,
+          "deviation": 0.0,
+          "in_range": true
+        }
+      ]
+    }
+  },
+  "warrior_pose": {
+    "joint_angles": {
+      "right_elbow": 179.97,
+      "left_elbow": 179.95,
+      "right_knee": 160.01,
+      "left_knee": 129.98,
+      "spine_bend": 0.1,
+      "torso_rotation": 0.01,
+      "right_shoulder_flexion": 20.0,
+      "left_shoulder_flexion": 19.96,
+      "right_hip_flexion": 170.12,
+      "left_hip_flexion": 134.9
+    },
+    "pose_parameters": {
+      "arm_symmetry": 99.96,
+      "knee_symmetry": 69.97,
+      "spine_straightness": 99.79,
+      "torso_tilt": -0.07,
+      "torso_rotation": 0.01,
+      "shoulder_alignment": 99.96,
+      "posture_stability": 92.33,
+      "right_arm_elevation": 160.0,
+      "left_arm_elevation": 160.04,
+      "weight_distribution": 34.98
+    },
+    "pose_score": 62.5,
+    "feedback": [
+      "Straighten your left knee.",
+      "Shift more weight to your right leg.",
+      "Bend your right knee more.",
+      "Adjust your knee bend \u2014 your legs should be asymmetric for this pose."
+    ],
+    "comparison": {
+      "pose_name": "warrior_pose",
+      "pose_score": 62.5,
+      "overall_accuracy": 66.4,
+      "parameter_errors": {
+        "right_elbow": 0.0,
+        "left_elbow": 0.0,
+        "left_knee": 29.98,
+        "right_knee": 9.99,
+        "spine_bend": 0.0,
+        "torso_rotation": 0.0,
+        "torso_tilt": 0.0,
+        "right_arm_elevation": 0.0,
+        "left_arm_elevation": 0.0,
+        "arm_symmetry": 0.0,
+        "knee_symmetry": 19.97,
+        "spine_straightness": 0.0,
+        "shoulder_alignment": 0.0,
+        "weight_distribution": 20.02
+      },
+      "parameter_accuracies": {
+        "right_elbow": 90.1,
+        "left_elbow": 90.1,
+        "left_knee": 0.0,
+        "right_knee": 0.0,
+        "spine_bend": 99.8,
+        "torso_rotation": 100.0,
+        "torso_tilt": 99.9,
+        "right_arm_elevation": 90.0,
+        "left_arm_elevation": 90.0,
+        "arm_symmetry": 90.1,
+        "knee_symmetry": 0.0,
+        "spine_straightness": 90.2,
+        "shoulder_alignment": 90.1,
+        "weight_distribution": 0.0
+      },
+      "mismatches": [
+        {
+          "parameter": "left_knee",
+          "label": "Left knee (front)",
+          "current_value": 129.98,
+          "target_min": 85,
+          "target_max": 100,
+          "deviation": 29.98,
+          "in_range": false
+        },
+        {
+          "parameter": "weight_distribution",
+          "label": "Weight on front leg",
+          "current_value": 34.98,
+          "target_min": 55,
+          "target_max": 75,
+          "deviation": -20.02,
+          "in_range": false
+        },
+        {
+          "parameter": "right_knee",
+          "label": "Right knee (back)",
+          "current_value": 160.01,
+          "target_min": 170,
+          "target_max": 180,
+          "deviation": -9.99,
+          "in_range": false
+        },
+        {
+          "parameter": "knee_symmetry",
+          "label": "Knee symmetry",
+          "current_value": 69.97,
+          "target_min": 0,
+          "target_max": 50,
+          "deviation": 19.97,
+          "in_range": false
+        },
+        {
+          "parameter": "right_elbow",
+          "label": "Right elbow",
+          "current_value": 179.97,
+          "target_min": 170,
+          "target_max": 180,
+          "deviation": 0.0,
+          "in_range": true
+        },
+        {
+          "parameter": "left_elbow",
+          "label": "Left elbow",
+          "current_value": 179.95,
+          "target_min": 170,
+          "target_max": 180,
+          "deviation": 0.0,
+          "in_range": true
+        },
+        {
+          "parameter": "spine_bend",
+          "label": "Spine bend",
+          "current_value": 0.1,
+          "target_min": -5,
+          "target_max": 5,
+          "deviation": 0.0,
+          "in_range": true
+        },
+        {
+          "parameter": "torso_rotation",
+          "label": "Torso rotation",
+          "current_value": 0.01,
+          "target_min": -10,
+          "target_max": 10,
+          "deviation": 0.0,
+          "in_range": true
+        },
+        {
+          "parameter": "torso_tilt",
+          "label": "Torso tilt",
+          "current_value": -0.07,
+          "target_min": -5,
+          "target_max": 5,
+          "deviation": 0.0,
+          "in_range": true
+        },
+        {
+          "parameter": "right_arm_elevation",
+          "label": "Right arm elevation",
+          "current_value": 160.0,
+          "target_min": 160,
+          "target_max": 180,
+          "deviation": 0.0,
+          "in_range": true
+        },
+        {
+          "parameter": "left_arm_elevation",
+          "label": "Left arm elevation",
+          "current_value": 160.04,
+          "target_min": 160,
+          "target_max": 180,
+          "deviation": 0.0,
+          "in_range": true
+        },
+        {
+          "parameter": "arm_symmetry",
+          "label": "Arm symmetry",
+          "current_value": 99.96,
+          "target_min": 90,
+          "target_max": 100,
+          "deviation": 0.0,
+          "in_range": true
+        },
+        {
+          "parameter": "spine_straightness",
+          "label": "Spine straightness",
+          "current_value": 99.79,
+          "target_min": 80,
+          "target_max": 100,
+          "deviation": 0.0,
+          "in_range": true
+        },
+        {
+          "parameter": "shoulder_alignment",
+          "label": "Shoulder alignment",
+          "current_value": 99.96,
+          "target_min": 85,
+          "target_max": 100,
+          "deviation": 0.0,
+          "in_range": true
+        }
+      ]
+    }
+  }
+}
