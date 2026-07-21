@@ -11,8 +11,12 @@ from .feedback_engine import FeedbackEngine
 from .joint_angles import JointAngleExtractor, JointAngles
 from .pose_comparison import PoseComparisonEngine, PoseComparisonResult
 from .pose_parameters import PoseParameterExtractor, PoseParameters
+from .it2fls import IT2FLS, IT2FLSResult
 from .pose_templates import (
     POSE_REGISTRY,
+    ARDHA_CHAKRASANA,
+    ARDHA_KATI_CHAKRASANA,
+    PADA_HASTASANA,
     TADASANA,
     VRIKSHASANA,
     WARRIOR_POSE,
@@ -61,10 +65,15 @@ __all__ = [
     "PoseComparisonEngine",
     "PoseComparisonResult",
     "FeedbackEngine",
+    "IT2FLS",
+    "IT2FLSResult",
     "PoseTemplate",
     "TADASANA",
     "VRIKSHASANA",
     "WARRIOR_POSE",
+    "PADA_HASTASANA",
+    "ARDHA_CHAKRASANA",
+    "ARDHA_KATI_CHAKRASANA",
     "POSE_REGISTRY",
     "get_pose",
     "list_poses",

@@ -205,10 +205,11 @@ class TestFullPipeline:
         result = engine.analyze(make_identity_frame(), "tadasana")
         assert "joint_angles" in result
         assert "pose_parameters" in result
-        assert "pose_score" in result
+        assert "overall_score" in result
+        assert "alignment_score" in result
         assert "feedback" in result
-        assert isinstance(result["pose_score"], float)
-        assert result["pose_score"] > 50.0
+        assert isinstance(result["overall_score"], float)
+        assert result["overall_score"] > 50.0
 
     def test_warrior_pose_feedback(self):
         engine = QuaternionBiomechanicsEngine()
@@ -227,7 +228,7 @@ class TestFullPipeline:
             "right_shin": [0, 10, 0],
         })
         result = engine.analyze(warrior, "warrior_pose")
-        assert result["pose_score"] is not None
+        assert result["overall_score"] is not None
         assert len(result["feedback"]) > 0
 
     def test_comparison_engine(self):
@@ -242,5 +243,5 @@ class TestFullPipeline:
     def test_feedback_engine(self):
         engine = QuaternionBiomechanicsEngine()
         engine.calibrate([make_identity_frame() for _ in range(30)])
-        result = engine.analyze(make_identity_frame(), "warrior_pose")
+        result = engine.process_frame(make_identity_frame(), target_pose="warrior_pose")
         assert isinstance(result["feedback"], list)

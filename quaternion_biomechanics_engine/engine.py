@@ -8,6 +8,7 @@ from typing import Dict, List, Optional
 
 from .calibration import CalibrationManager
 from .feedback_engine import FeedbackEngine
+from .it2fls import IT2FLS
 from .joint_angles import JointAngleExtractor, JointAngles
 from .pose_comparison import PoseComparisonEngine, PoseComparisonResult
 from .pose_parameters import PoseParameterExtractor, PoseParameters
@@ -30,6 +31,7 @@ class QuaternionBiomechanicsEngine:
         self.pose_extractor = PoseParameterExtractor()
         self.comparison_engine = PoseComparisonEngine()
         self.feedback_engine = FeedbackEngine()
+        self.fuzzy = IT2FLS()
 
         self._last_joint_angles: Optional[JointAngles] = None
         self._last_pose_params: Optional[PoseParameters] = None
@@ -101,8 +103,20 @@ class QuaternionBiomechanicsEngine:
         frame: Dict[str, list],
         target_pose: str,
     ) -> dict:
-        """Convenience alias for process_frame with a required target pose."""
-        return self.process_frame(frame, target_pose=target_pose)
+        """Process a frame and score it with the IT2 fuzzy logic system."""
+        angles = self.process_frame(frame)
+        features = {**angles["joint_angles"], **angles["pose_parameters"]}
+        result = self.fuzzy.evaluate(features, pose_name=target_pose)
+        return {
+            "joint_angles": angles["joint_angles"],
+            "pose_parameters": angles["pose_parameters"],
+            "alignment_score": result.alignment_score,
+            "stability_score": result.stability_score,
+            "balance_score": result.balance_score,
+            "overall_score": result.overall_score,
+            "confidence_interval": result.alignment_interval,
+            "feedback": result.feedback,
+        }
 
     def compare_pose(
         self,
